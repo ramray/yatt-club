@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Клуб настольного тенниса yatt — Ясенево | Скоро открытие</title>
+<meta name="description" content="Клуб настольного тенниса yatt в Ясенево: аренда столов, тренировки для взрослых и детей, турниры. Скоро открытие — первая аренда стола со скидкой 50%.">
+
+<!-- Open Graph — чтобы ссылка в мессенджерах и соцсетях выглядела как карточка -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Клуб настольного тенниса yatt — Ясенево">
+<meta property="og:description" content="Скоро открытие. Первая аренда стола со скидкой 50%. Аренда, тренировки, турниры.">
+<meta property="og:image" content="img/hero-serve.jpg">
+
+<!-- Шрифт. Если интернета нет — подхватится системный fallback. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ============================================================
+     КОНТАКТЫ. Замените везде в этом файле (поиск по файлу):
+       70000000000  — WhatsApp и tel:
+       t.me/yatt_club — Telegram
+       info@example.com — почта
+     В js/main.js замените WA и TG (константы в начале файла).
+     ============================================================ -->
+
+<!-- ============================================================
+     SVG-СПРАЙТ ИКОНОК. Вызов: <svg class="i"><use href="#i-mail"></use></svg>
+     ============================================================ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4.2l-8 5-8-5V6l8 5 8-5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm1 10.59V6a1 1 0 00-2 0v7a1 1 0 00.29.71l4 4a1 1 0 001.42-1.42z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M13.2 4.6L20.6 12l-7.4 7.4-1.4-1.4L17.8 13H3v-2h14.8l-6-6z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.9 4.3L18.7 20a1.3 1.3 0 01-2.1.8l-5.2-3.8-2.5 2.4a.9.9 0 01-1.4-.2l-.6-4.6 9.3-8.4.4 6.9L19 7.7a.9.9 0 011.4.6zM8.9 13.8l8.5-5.6-6.9 6.2-.3 3z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1.2.2-3.6-.9-3.8-3.6-4-3.8-1-1.4-1-2.7.6-1.9.9-2.1a.9.9 0 01.6-.3h.5a1.5 1.5 0 011.1 1l.5 1.2a1 1 0 010 .9l-.4.6-.3.4a1 1 0 01-1 .4 6.7 6.7 0 01-2.6-2 6.5 6.5 0 01-1.4-2.5 1 1 0 01.3-.9l.5-.6.6-.6a1 1 0 011-.3l1 .1a1.3 1.3 0 011 .7l.5 1.2a1.5 1.5 0 010 .8l-.3.6-.5.6a1.3 1.3 0 01-1 .5 3.4 3.4 0 00-1.4.7 5.3 5.3 0 002.6 2.6 4.7 4.7 0 002 .7 3.8 3.8 0 001.6-.4 3 3 0 001.1-1.3l.3-.8z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1s3.2.6 4.4 1.8 1.7 2.6 1.8 4.4.1 2.3.1 5.5-0 3.6-.1 4.9-.6 3.2-1.8 4.4-2.6 1.7-4.4 1.8-2.3.1-5.5.1-3.6 0-4.9-.1s-3.2-.6-4.4-1.8-1.7-2.6-1.8-4.4-.1-2.3-.1-5.5 0-3.6.1-4.9.6-3.2 1.8-4.4 2.6-1.7 4.4-1.8S8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1018.6 12 6.6 6.6 0 0012 5.4zm0 10.9A4.3 4.3 0 1116.3 12 4.3 4.3 0 0112 16.3zm6.9-11.1a1.5 1.5 0 11-1.6-1.6 1.5 1.5 0 011.6 1.6z"/></symbol>
+  <symbol id="i-pin-drop" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1114.5 9 2.5 2.5 0 0112 11.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><path d="M16 11a3 3 0 10-3-3 3 3 0 003 3zm-8 0a3 3 0 10-3-3 3 3 0 003 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0a4.4 4.4 0 00-1 .1 5.2 5.2 0 012.9 2.1 3.5 3.5 0 011 2.3V19h6v-2.5c0-2.3-4.7-3.5-8.9-3.5z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M17 3H7v6a5 5 0 004 4.9V16H7v2h3.5v2h3v-2H17v-2h-4v-2.1A5 5 0 0017 9V3zM5 5H3v2a3 3 0 003 3V7H5zm14 0h-2v3h2a3 3 0 003-3V5z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2l1.9 5.6L19.5 9l-5.6 1.9L12 16.5 10.1 10.9 4.5 9l5.6-1.4zM19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18.3 5.7L12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></symbol>
+</svg>
+
+<!-- ============================================================
+     1. ВЕРХНЯЯ ПАНЕЛЬ
+     ============================================================ -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <a class="topbar__item" href="tel:+70000000000"><svg class="i"><use href="#i-phone"/></svg> +7 (000) 000-00-00</a>
+    <span class="topbar__item topbar__item--muted"><svg class="i"><use href="#i-clock"/></svg> Пн–Вс, 10:00–22:00</span>
+    <div class="topbar__socials">
+      <a href="https://t.me/yatt_club" aria-label="Telegram" title="Telegram"><svg class="i"><use href="#i-tg"/></svg></a>
+      <a href="https://wa.me/70000000000" aria-label="WhatsApp" title="WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
+      <a href="#" aria-label="Instagram" title="Instagram"><svg class="i"><use href="#i-ig"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     2. ШАПКА
+     ============================================================ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="#top">
+      <span class="logo__mark">TT</span>
+      <span class="logo__text">yatt</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Главное меню">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#about">О клубе</a></li>
+        <li class="nav__item"><a href="#services">Услуги и цены</a></li>
+        <li class="nav__item"><a href="#gallery">Наш зал</a></li>
+        <li class="nav__item"><a href="#team">Тренеры</a></li>
+        <li class="nav__item"><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--accent header__cta" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20узнать%20об%20открытии%20клуба%20yatt">СКИДКА 50%</a>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <svg class="i"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     3. ГЛАВНЫЙ ЭКРАН
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="container hero__grid">
+
+    <div class="hero__text">
+      <span class="badge"><svg class="i"><use href="#i-sparkle"/></svg> Скоро открытие · Ясенево</span>
+
+      <h1 class="hero__title">Клуб настольного тенниса <span>yatt</span></h1>
+      <hr class="sep">
+
+      <p class="hero__lead">
+        Современный зал, тренеры-призёры и собственные турниры.
+        Забронируйте стол заранее — и получите <b>первую аренду со скидкой 50%</b>.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20забронировать%20стол%20со%20скидкой%2050%25">ЗАБРОНИРОВАТЬ СТОЛ −50%</a>
+        <a class="btn btn--outline" href="#services">СМОТРЕТЬ ЦЕНЫ</a>
+      </div>
+
+      <ul class="hero__facts">
+        <li><svg class="i"><use href="#i-check"/></svg> Профессиональные столы и сетки между столами</li>
+        <li><svg class="i"><use href="#i-check"/></svg> Раздевалки с душевыми, зона отдыха</li>
+        <li><svg class="i"><use href="#i-check"/></svg> Научим играть с нуля за 3 занятия</li>
+      </ul>
+    </div>
+
+    <div class="hero__media">
+      <img class="hero__photo" src="img/hero-serve.jpg" alt="Подача мяча в настольном теннисе" width="600" height="400">
+      <img class="hero__photo hero__photo--sm" src="img/hall-table.jpg" alt="Стол для настольного тенниса в зале" width="600" height="500">
+      <span class="sticker">−50%<small>первая аренда</small></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Бегущая строка — фирменный «шум» вместо баннера -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Скоро открытие</span><i>●</i><span>Ясенево</span><i>●</i><span>Первая аренда −50%</span><i>●</i><span>Аренда · Тренировки · Турниры</span><i>●</i>
+    <span>Скоро открытие</span><i>●</i><span>Ясенево</span><i>●</i><span>Первая аренда −50%</span><i>●</i><span>Аренда · Тренировки · Турниры</span><i>●</i>
+  </div>
+</div>
+
+<!-- ============================================================
+     4. О КЛУБЕ + ПРЕИМУЩЕСТВА
+     ============================================================ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="sec-head sec-head--left">
+      <h2>О клубе <span class="accent">yatt</span></h2>
+      <hr class="sep">
+      <p class="sub">Мы открываем клуб в Ясенево и уже сейчас бронируем первым гостям столы, тренировки и места на турнирах — с ценами до открытия.</p>
+    </div>
+
+    <div class="adv">
+      <div class="adv__item reveal">
+        <div class="adv__icon"><svg class="i"><use href="#i-pin-drop"/></svg></div>
+        <h3>Шаговая доступность</h3>
+        <p>Ясенево, 5 минут от станции. Парковка и удобный вход.</p>
+      </div>
+      <div class="adv__item reveal">
+        <div class="adv__icon"><svg class="i"><use href="#i-cup"/></svg></div>
+        <h3>Тренеры-призёры</h3>
+        <p>Действующие спортсмены, МС и КМС с тренерским стажем от 10 лет.</p>
+      </div>
+      <div class="adv__item reveal">
+        <div class="adv__icon"><svg class="i"><use href="#i-bolt"/></svg></div>
+        <h3>Современный зал</h3>
+        <p>Новые столы, спортивное покрытие, свет, вентиляция и душевые.</p>
+      </div>
+      <div class="adv__item reveal">
+        <div class="adv__icon"><svg class="i"><use href="#i-people"/></svg></div>
+        <h3>Турниры и сообщество</h3>
+        <p>Рейтинговые турниры с призовыми местами и поездками на соревнования.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. УСЛУГИ И ЦЕНЫ — блоки «фото + цена + кнопка»
+     ============================================================ -->
+<section class="section section--tint" id="services">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Услуги и цены</h2>
+      <hr class="sep">
+      <p class="sub">Цены предварительные — зафиксируем их для всех, кто запишется до открытия</p>
+    </div>
+
+    <div class="services">
+
+      <article class="svc">
+        <div class="svc__media">
+          <img class="svc__img" src="img/service-rent.jpg" alt="Ракетки у сетки стола" width="500" height="332">
+        </div>
+        <div class="svc__body">
+          <span class="chip">Первый визит −50%</span>
+          <h3>Аренда стола</h3>
+          <p>Самостоятельная игра в общем зале, до 4 человек. Ракетки и мячи выдаём на ресепшене.</p>
+          <div class="svc__buy">
+            <div class="svc__price">1 000 ₽<small>60 минут</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20забронировать%20аренду%20стола%20(клуб%20yatt)">ЗАБРОНИРОВАТЬ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc svc--flip">
+        <div class="svc__media">
+          <img class="svc__img" src="img/service-coach.jpg" alt="Тренер и юный игрок" width="449" height="600">
+        </div>
+        <div class="svc__body">
+          <h3>Индивидуальная тренировка</h3>
+          <p>Персональная работа с тренером: постановка техники с нуля или работа над результатом.</p>
+          <div class="svc__buy">
+            <div class="svc__price">2 500 ₽<small>60 минут</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20записаться%20на%20индивидуальную%20тренировку%20(клуб%20yatt)">ЗАПИСАТЬСЯ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__media">
+          <img class="svc__img" src="img/service-kids.jpg" alt="Детская тренировка по настольному теннису" width="600" height="400">
+        </div>
+        <div class="svc__body">
+          <h3>Групповые тренировки (дети)</h3>
+          <p>Группы от 2 до 10 человек для ребят до 15 лет. Увлечём спортом и дисциплиной.</p>
+          <div class="svc__buy">
+            <div class="svc__price">1 000 ₽<small>90 минут</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20записать%20ребёнка%20на%20групповую%20тренировку%20(клуб%20yatt)">ЗАПИСАТЬСЯ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc svc--flip">
+        <div class="svc__media">
+          <img class="svc__img" src="img/service-robot.jpg" alt="Стол и ракетки для игры" width="600" height="500">
+        </div>
+        <div class="svc__body">
+          <h3>Групповые тренировки (взрослые)</h3>
+          <p>Занятия в группе до 10 человек: разминка, техника, игровая практика.</p>
+          <div class="svc__buy">
+            <div class="svc__price">1 200 ₽<small>90 минут</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20записаться%20на%20групповую%20тренировку%20для%20взрослых%20(клуб%20yatt)">ЗАПИСАТЬСЯ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__media">
+          <img class="svc__img" src="img/hall-table.jpg" alt="Стол для тренировок" width="600" height="500">
+        </div>
+        <div class="svc__body">
+          <h3>Тренировка с роботом</h3>
+          <p>Отработка приёмов и техники с тренажёром-подавателем, без партнёра.</p>
+          <div class="svc__buy">
+            <div class="svc__price">1 200 ₽<small>60 минут</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20тренировку%20с%20роботом%20(клуб%20yatt)">ЗАПИСАТЬСЯ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc svc--flip">
+        <div class="svc__media">
+          <img class="svc__img" src="img/hero-serve.jpg" alt="Игровой момент матча" width="600" height="400">
+        </div>
+        <div class="svc__body">
+          <h3>Турниры</h3>
+          <p>Рейтинговые турниры с лесенками и открытыми сетками. Ценные призы — услуги клуба.</p>
+          <div class="svc__buy">
+            <div class="svc__price">от 500 ₽<small>участие</small></div>
+            <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20узнать%20о%20турнирах%20(клуб%20yatt)">ПОДРОБНЕЕ</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. НАШ ЗАЛ — галерея с лайтбоксом
+     ============================================================ -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Наш зал</h2>
+      <hr class="sep">
+      <p class="sub">Первые фото — обновляем по мере готовности клуба</p>
+    </div>
+
+    <div class="gallery">
+      <button class="gallery__item" type="button"><img src="img/hero-serve.jpg" alt="Подача мяча" width="600" height="400"></button>
+      <button class="gallery__item" type="button"><img src="img/hall-table.jpg" alt="Стол в зале" width="600" height="500"></button>
+      <button class="gallery__item" type="button"><img src="img/service-rent.jpg" alt="Ракетки у сетки" width="500" height="332"></button>
+      <button class="gallery__item" type="button"><img src="img/service-kids.jpg" alt="Детская тренировка" width="600" height="400"></button>
+      <button class="gallery__item" type="button"><img src="img/service-coach.jpg" alt="Тренировочный процесс" width="449" height="600"></button>
+      <button class="gallery__item" type="button"><img src="img/service-robot.jpg" alt="Стол и ракетки" width="600" height="500"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. ТРЕНЕРЫ
+     ============================================================ -->
+<section class="section section--tint" id="team">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Тренерский состав</h2>
+      <hr class="sep">
+      <p class="sub">Публикуем имена и фото ближе к открытию — состав уже согласован</p>
+    </div>
+
+    <div class="team">
+      <article class="coach reveal">
+        <div class="coach__mark">ИФ</div>
+        <h3>Имя Фамилия</h3>
+        <hr class="sep sep--sm">
+        <p>Мастер спорта, многократный призёр турниров. Постановка техники с нуля.</p>
+        <a class="card__more" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20на%20тренировку%20к%20тренеру%20(клуб%20yatt)">ЗАПИСАТЬСЯ <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="coach reveal">
+        <div class="coach__mark">КМ</div>
+        <h3>Имя Фамилия</h3>
+        <hr class="sep sep--sm">
+        <p>КМС, стаж более 10 лет. Работа со взрослыми и детьми, индивидуальные программы.</p>
+        <a class="card__more" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20на%20тренировку%20к%20тренеру%20(клуб%20yatt)">ЗАПИСАТЬСЯ <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="coach reveal">
+        <div class="coach__mark">МС</div>
+        <h3>Имя Фамилия</h3>
+        <hr class="sep sep--sm">
+        <p>Мастер спорта, чемпион региона. Подачи, приём, игра против шипов.</p>
+        <a class="card__more" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20на%20тренировку%20к%20тренеру%20(клуб%20yatt)">ЗАПИСАТЬСЯ <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="coach reveal">
+        <div class="coach__mark">МС</div>
+        <h3>Имя Фамилия</h3>
+        <hr class="sep sep--sm">
+        <p>Мастер спорта, международные турниры. Техника, работа ног, игровое мышление.</p>
+        <a class="card__more" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20на%20тренировку%20к%20тренеру%20(клуб%20yatt)">ЗАПИСАТЬСЯ <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. БЛОК-ЗАЯВКА (открывает чат WhatsApp с заполненным текстом)
+     ============================================================ -->
+<section class="cta" id="price">
+  <div class="container">
+    <div class="cta__grid">
+      <div class="cta__text">
+        <span class="eyebrow">До открытия</span>
+        <h2>Забронируй стол<br>со скидкой 50%</h2>
+        <hr class="sep sep--light">
+        <p>Оставьте имя и телефон — напишем в течение часа и закрепим скидку за вами до открытия клуба.</p>
+        <p class="cta__alt">Или сразу напишите нам: <a href="https://t.me/yatt_club">Telegram</a> · <a href="https://wa.me/70000000000">WhatsApp</a></p>
+      </div>
+
+      <form class="form" id="leadForm" novalidate>
+        <div class="form__row">
+          <input type="text" name="name" placeholder="Ваше имя *" required autocomplete="name">
+          <input type="tel" name="phone" placeholder="Телефон *" required autocomplete="tel">
+        </div>
+        <label class="form__check">
+          <input type="checkbox" name="agree" required>
+          <span>Отправляя заявку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></span>
+        </label>
+        <button class="btn btn--accent btn--block" type="submit">ЗАКРЕПИТЬ СКИДКУ 50%</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     9. КОНТАКТЫ + КАРТА
+     ============================================================ -->
+<section class="section" id="contacts">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Контакты</h2>
+      <hr class="sep">
+      <p class="sub">Мы на связи даже до открытия</p>
+    </div>
+
+    <div class="contacts">
+      <div class="contacts__item">
+        <div class="adv__icon"><svg class="i"><use href="#i-pin"/></svg></div>
+        <h3>АДРЕС</h3>
+        <p>Москва, Ясенево</p>
+        <span>точный адрес — после открытия</span>
+      </div>
+      <div class="contacts__item">
+        <div class="adv__icon"><svg class="i"><use href="#i-phone"/></svg></div>
+        <h3>ТЕЛЕФОН И ЧАСЫ</h3>
+        <p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+        <span>ежедневно 10:00–22:00</span>
+      </div>
+      <div class="contacts__item">
+        <div class="adv__icon"><svg class="i"><use href="#i-wa"/></svg></div>
+        <h3>МЕССЕНДЖЕРЫ</h3>
+        <p><a href="https://wa.me/70000000000">WhatsApp</a> · <a href="https://t.me/yatt_club">Telegram</a></p>
+        <span>ответим в течение часа</span>
+      </div>
+    </div>
+
+    <!-- КАРТА: раскомментируйте iframe с вашими координатами
+         <iframe src="https://yandex.ru/map-widget/v1/?ll=37.58,55.68&z=16"
+                 width="100%" height="380" style="border:0" loading="lazy"></iframe> -->
+    <div class="map" data-label="ЗДЕСЬ БУДЕТ КАРТА">
+      <a class="btn btn--accent" href="https://wa.me/70000000000?text=Здравствуйте!%20Подскажите%20адрес%20клуба%20yatt">СПРОСИТЬ АДРЕС</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     10. ПОДВАЛ
+     ============================================================ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="logo logo--light" href="#top">
+        <span class="logo__mark">TT</span>
+        <span class="logo__text">yatt</span>
+      </a>
+      <div class="footer__socials">
+        <a href="https://t.me/yatt_club" aria-label="Telegram"><svg class="i"><use href="#i-tg"/></svg></a>
+        <a href="https://wa.me/70000000000" aria-label="WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__nav">
+      <a href="#about">О клубе</a>
+      <a href="#services">Услуги и цены</a>
+      <a href="#gallery">Наш зал</a>
+      <a href="#team">Тренеры</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="footer__legal">
+      <a href="#">Политика конфиденциальности</a>
+      <span>© yatt 2026. Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     11. ЛИПКИЙ ПРОМО-БАР (главный конверсионный блок)
+     ============================================================ -->
+<div class="promobar" id="promobar">
+  <div class="container promobar__inner">
+    <p class="promobar__text">
+      <b>Скоро открытие</b>
+      Первая аренда стола <mark>−50%</mark>
+    </p>
+    <a class="btn btn--accent promobar__cta" href="https://wa.me/70000000000?text=Здравствуйте!%20Хочу%20забронировать%20первую%20аренду%20со%20скидкой%2050%25">ЗАБРОНИРОВАТЬ</a>
+    <button class="promobar__close" id="promobarClose" aria-label="Скрыть сообщение"><svg class="i"><use href="#i-close"/></svg></button>
+  </div>
+</div>
+
+<!-- Лайтбокс галереи -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" data-lb-close aria-label="Закрыть"><svg class="i"><use href="#i-close"/></svg></button>
+  <img class="lightbox__img" id="lightboxImg" alt="">
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
