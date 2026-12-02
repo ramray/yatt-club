@@ -13,7 +13,7 @@ WhatsApp/Telegram, внизу липкий промо-бар.
 Двойной клик по `index.html` — работает офлайн, сервер не нужен.
 
 ```
-tenix-template/
+yatt-site/
 ├── index.html      — вся разметка
 ├── css/style.css   — стили, переменные цветов, адаптив
 ├── js/main.js      — меню, лайтбокс, форма → WhatsApp, промо-бар
